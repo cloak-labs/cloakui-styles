@@ -1,5 +1,5 @@
 import type { CVA, CX, VariantProps } from "cva";
-import { cx } from "./cva";
+import { cx } from "./cva.js";
 export type { CVA, CX };
 export type ClassValue = Parameters<typeof cx>[0];
 export type ClassObject = {

@@ -1,5 +1,5 @@
-export * from "./types";
-export { defineConfig } from "./config";
-export { cva, cx, compose, cxDeep } from "./cva";
-export { lazyFactory } from "./lazyFactory";
-export { buttonStyles } from "./button";
+export * from "./types.js";
+export { defineConfig } from "./config.js";
+export { cva, cx, compose, cxDeep } from "./cva.js";
+export { lazyFactory } from "./lazyFactory.js";
+export { buttonStyles } from "./button.js";

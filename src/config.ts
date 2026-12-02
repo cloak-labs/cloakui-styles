@@ -1,5 +1,5 @@
 import { type CVA, type CX, defineConfig as defineCVAConfig } from "cva";
-import { type Compose } from "./types";
+import { type Compose } from "./types.js";
 
 type CloakUI_Config = {
   cvaConfig: Parameters<typeof defineCVAConfig>[0];

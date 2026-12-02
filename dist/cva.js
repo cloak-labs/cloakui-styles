@@ -1,4 +1,4 @@
-import { getUserConfiguredApi } from "./config";
+import { getUserConfiguredApi } from "./config.js";
 // We export wrappers around cva/cx/compose that act as getters for our user-configured cva/cx/compose functions
 export const cva = (props) => getUserConfiguredApi().cva(props);
 export const cx = (...inputs) => getUserConfiguredApi().cx(...inputs);

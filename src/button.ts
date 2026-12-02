@@ -1,4 +1,4 @@
-import { cva } from "./cva";
+import { cva } from "./cva.js";
 import { type VariantProps } from "cva";
 
 export const buttonStyles = cva({
