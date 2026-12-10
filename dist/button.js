@@ -1,4 +1,4 @@
-import { cva } from "./cva";
+import { cva } from "./cva.js";
 export const buttonStyles = cva({
     base: "group/btn leading-none [text-shadow:none] inline-flex items-center justify-center whitespace-nowrap rounded-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-focus disabled:pointer-events-none disabled:opacity-50 btn",
     variants: {
