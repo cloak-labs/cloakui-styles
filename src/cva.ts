@@ -1,6 +1,6 @@
-import { getUserConfiguredApi } from "./config";
+import { getUserConfiguredApi } from "./config.js";
 import { CX, type CVA } from "cva";
-import { ClassObject, ClassValue, Compose } from "./types";
+import { ClassObject, ClassValue, Compose } from "./types.js";
 
 // We export wrappers around cva/cx/compose that act as getters for our user-configured cva/cx/compose functions
 export const cva: CVA = (props) => getUserConfiguredApi().cva(props);

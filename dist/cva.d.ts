@@ -1,5 +1,5 @@
 import { CX, type CVA } from "cva";
-import { ClassObject, Compose } from "./types";
+import { ClassObject, Compose } from "./types.js";
 export declare const cva: CVA;
 export declare const cx: CX;
 export declare const compose: Compose;
